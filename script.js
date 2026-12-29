@@ -149,25 +149,48 @@ $("#burger").addEventListener("click", () =>
 );
 
 // ===== 6. QUOTATION FORM =====
-// FormSubmit does not work when index.html is opened from your computer.
-// In that case we open the email app with the details filled in.
+// Live website: send with FormSubmit and show the result under the button.
+// File opened from your computer: FormSubmit does not work, so open WhatsApp.
 $$("form").forEach((form) => {
-  form.addEventListener("submit", (event) => {
-    if (location.protocol != "file:") return; // live website: send normally
+  const button = form.querySelector('[type="submit"]');
+  const status = document.createElement("p");
+  status.setAttribute("role", "status");
+  status.style.margin = "12px 0 0";
+  form.append(status);
+
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
 
-    const message =
-      "Name: " + form.elements["name"].value + "\n" +
-      "Company: " + form.elements["company"].value + "\n" +
-      "Email: " + form.elements["email"].value + "\n" +
-      "Phone: " + form.elements["phone"].value + "\n" +
-      "Product: " + form.elements["product"].value + "\n" +
-      "Message: " + form.elements["message"].value;
+    if (location.protocol == "file:") {
+      const message = ["name", "company", "email", "phone", "product", "message"]
+        .map((field) => field + ": " + form.elements[field].value)
+        .join("\n");
+      window.open(
+        "https://wa.me/" + whatsapp + "?text=" + encodeURIComponent(message),
+        "_blank",
+      );
+      status.textContent = "Please press Send in WhatsApp to finish your request.";
+      return;
+    }
 
-    location.href =
-      "mailto:" + email +
-      "?subject=New quotation request" +
-      "&body=" + encodeURIComponent(message);
+    button.disabled = true;
+    status.textContent = "Sending...";
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/" + email, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form),
+      });
+      const result = await response.json();
+      if (String(result.success) != "true") throw new Error(result.message);
+      status.textContent = "Thank you! Your request has been sent.";
+      form.reset();
+    } catch (error) {
+      console.error(error);
+      status.textContent =
+        "Request not sent: " + error.message + ". Please contact us on WhatsApp.";
+    }
+    button.disabled = false;
   });
 });
 
