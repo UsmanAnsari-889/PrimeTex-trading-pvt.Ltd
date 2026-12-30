@@ -151,30 +151,41 @@ $("#burger").addEventListener("click", () =>
 // ===== 6. QUOTATION FORM =====
 // Live website: send with FormSubmit and show the result under the button.
 // File opened from your computer: FormSubmit does not work, so open WhatsApp.
+$// ===== 6. QUOTATION FORM: EMAIL DELIVERY =====
+// FormSubmit forwards website inquiries to the email configured above.
+// The first submission may require email activation from FormSubmit.
 $$("form").forEach((form) => {
   const button = form.querySelector('[type="submit"]');
   const status = document.createElement("p");
   status.setAttribute("role", "status");
+  status.setAttribute("aria-live", "polite");
   status.style.margin = "12px 0 0";
   form.append(status);
 
+  // Prevent duplicate submissions while one request is in progress.
+  let isSending = false;
+
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (isSending) return;
 
-    if (location.protocol == "file:") {
+    if (location.protocol === "file:") {
       const message = ["name", "company", "email", "phone", "product", "message"]
-        .map((field) => field + ": " + form.elements[field].value)
+        .map((field) => field + ": " + (form.elements[field]?.value || ""))
         .join("\n");
       window.open(
         "https://wa.me/" + whatsapp + "?text=" + encodeURIComponent(message),
         "_blank",
+        "noopener",
       );
-      status.textContent = "Please press Send in WhatsApp to finish your request.";
+      status.textContent =
+        "This form needs your website to be hosted online. Your request has been prepared in WhatsApp.";
       return;
     }
 
+    isSending = true;
     button.disabled = true;
-    status.textContent = "Sending...";
+    status.textContent = "Sending your request...";
     try {
       const response = await fetch("https://formsubmit.co/ajax/" + email, {
         method: "POST",
@@ -182,15 +193,20 @@ $$("form").forEach((form) => {
         body: new FormData(form),
       });
       const result = await response.json();
-      if (String(result.success) != "true") throw new Error(result.message);
-      status.textContent = "Thank you! Your request has been sent.";
+      if (!response.ok || String(result.success) !== "true") {
+        throw new Error(result.message || "The email service could not accept the request.");
+      }
+      status.textContent =
+        "Thank you! Your request has been submitted. We will contact you soon.";
       form.reset();
     } catch (error) {
-      console.error(error);
+      console.error("Quotation submission failed:", error);
       status.textContent =
-        "Request not sent: " + error.message + ". Please contact us on WhatsApp.";
+        "Your request could not be sent by email. Please try again or contact us on WhatsApp.";
+    } finally {
+      isSending = false;
+      button.disabled = false;
     }
-    button.disabled = false;
   });
 });
 
