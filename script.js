@@ -1,6 +1,6 @@
 // ===== SETTINGS =====
 const whatsapp = "923132373984";
-const email = "rizwanahmedansari889@gmail.com";
+const email = "munshadusman@gmail.com";
 
 // short helpers to find things on the page
 const $ = (selector) => document.querySelector(selector);
@@ -148,10 +148,10 @@ $("#burger").addEventListener("click", () =>
   $("#nav").classList.toggle("open"),
 );
 
-// ===== 6. QUOTATION FORM =====
+//===== 6. QUOTATION FORM =====
 // Live website: send with FormSubmit and show the result under the button.
 // File opened from your computer: FormSubmit does not work, so open WhatsApp.
-$// ===== 6. QUOTATION FORM: EMAIL DELIVERY =====
+$; ///===== 6. QUOTATION FORM: EMAIL DELIVERY =====
 // FormSubmit forwards website inquiries to the email configured above.
 // The first submission may require email activation from FormSubmit.
 $$("form").forEach((form) => {
@@ -170,7 +170,14 @@ $$("form").forEach((form) => {
     if (isSending) return;
 
     if (location.protocol === "file:") {
-      const message = ["name", "company", "email", "phone", "product", "message"]
+      const message = [
+        "name",
+        "company",
+        "email",
+        "phone",
+        "product",
+        "message",
+      ]
         .map((field) => field + ": " + (form.elements[field]?.value || ""))
         .join("\n");
       window.open(
@@ -194,7 +201,9 @@ $$("form").forEach((form) => {
       });
       const result = await response.json();
       if (!response.ok || String(result.success) !== "true") {
-        throw new Error(result.message || "The email service could not accept the request.");
+        throw new Error(
+          result.message || "The email service could not accept the request.",
+        );
       }
       status.textContent =
         "Thank you! Your request has been submitted. We will contact you soon.";
