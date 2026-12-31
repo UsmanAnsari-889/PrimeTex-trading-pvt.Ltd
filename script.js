@@ -1,6 +1,6 @@
 // ===== SETTINGS =====
 const whatsapp = "923132373984";
-const email = "munshadusman@gmail.com";
+const email = "rizwanahmedansari889@gmail.com";
 
 // short helpers to find things on the page
 const $ = (selector) => document.querySelector(selector);
