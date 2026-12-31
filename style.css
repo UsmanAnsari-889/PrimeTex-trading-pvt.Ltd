@@ -801,3 +801,19 @@ img.main {
   padding: 3px 0;
   font-size: 0.92rem;
 }
+
+/* ===== WEAVING LOOMS TEXT (replaces the machine cards) ===== */
+.tile.looms {
+  grid-column: 1 / -1;
+}
+.tile.looms:hover {
+  transform: none;
+  border-color: var(--line);
+}
+.looms ul {
+  margin: 0;
+  padding-left: 20px;
+}
+.looms li {
+  margin-top: 8px;
+}
