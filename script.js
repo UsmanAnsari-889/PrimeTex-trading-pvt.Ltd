@@ -1,6 +1,6 @@
 // ===== SETTINGS =====
 const whatsapp = "923132373984";
-const email = "rizwanahmedansari889@gmail.com";
+const accessKey = "f644540d-1af8-414c-a97a-96ffadd16b08"; // Web3Forms key
 
 // short helpers to find things on the page
 const $ = (selector) => document.querySelector(selector);
@@ -148,12 +148,9 @@ $("#burger").addEventListener("click", () =>
   $("#nav").classList.toggle("open"),
 );
 
-//===== 6. QUOTATION FORM =====
-// Live website: send with FormSubmit and show the result under the button.
-// File opened from your computer: FormSubmit does not work, so open WhatsApp.
-$; ///===== 6. QUOTATION FORM: EMAIL DELIVERY =====
-// FormSubmit forwards website inquiries to the email configured above.
-// The first submission may require email activation from FormSubmit.
+// ===== 6. QUOTATION FORM =====
+// Live website: send with Web3Forms and show the result under the button.
+// File opened from your computer: open WhatsApp instead.
 $$("form").forEach((form) => {
   const button = form.querySelector('[type="submit"]');
   const status = document.createElement("p");
@@ -170,14 +167,7 @@ $$("form").forEach((form) => {
     if (isSending) return;
 
     if (location.protocol === "file:") {
-      const message = [
-        "name",
-        "company",
-        "email",
-        "phone",
-        "product",
-        "message",
-      ]
+      const message = ["name", "company", "email", "phone", "product", "message"]
         .map((field) => field + ": " + (form.elements[field]?.value || ""))
         .join("\n");
       window.open(
@@ -194,16 +184,18 @@ $$("form").forEach((form) => {
     button.disabled = true;
     status.textContent = "Sending your request...";
     try {
-      const response = await fetch("https://formsubmit.co/ajax/" + email, {
+      const formData = new FormData(form);
+      formData.append("access_key", accessKey);
+      formData.append("subject", "New quotation request");
+
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { Accept: "application/json" },
-        body: new FormData(form),
+        body: formData,
       });
       const result = await response.json();
       if (!response.ok || String(result.success) !== "true") {
-        throw new Error(
-          result.message || "The email service could not accept the request.",
-        );
+        throw new Error(result.message || "The email service could not accept the request.");
       }
       status.textContent =
         "Thank you! Your request has been submitted. We will contact you soon.";
