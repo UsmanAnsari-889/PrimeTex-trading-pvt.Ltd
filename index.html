@@ -15,6 +15,9 @@
   </head>
   <body>
     <header>
+      <div class="services">
+        <p>Specialty in Sizing and Weaving</p>
+      </div>
       <div class="wrap bar">
         <a class="logo" href="#home">
           <img src="./Assests/Logo.png" alt="PrimeTex" />
@@ -32,7 +35,7 @@
           ><a class="l" href="#about" data-p="about">About Us</a>
           <a class="l" href="#products" data-p="products"
             >Products &amp; Solutions</a
-          ><a class="l" href="#sourcing" data-p="sourcing">Sourcing</a>
+          ><a class="l" href="#sourcing" data-p="sourcing">Our Experience</a>
           <a class="l" href="#contact" data-p="contact">Contact Us</a>
           <a
             class="btn wa sm"
@@ -50,7 +53,7 @@
       <div class="page" id="page-home">
         <section class="hero">
           <div class="wrap">
-            <div>
+            <div class="hero-1">
               <span class="pill">Textile industry sourcing partner</span>
               <h1 id="heroHeading">
                 Quality products. Reliable sourcing.
@@ -58,15 +61,16 @@
               </h1>
               <p>
                 PrimeTex helps textile businesses source industrial materials,
-                machinery components and production essentials, with a focus on
-                quality, timely communication and practical solutions.
+                sizing chemicals, sizing and weaving machinery, and machinery
+                components, with a focus on quality, timely communication and
+                practical solutions.
               </p>
               <div class="row">
                 <a class="btn" href="#products">Explore Products</a
                 ><button class="btn out" data-quote>Request a Quotation</button>
               </div>
             </div>
-            <div class="vis">
+            <div class="hero-2">
               <button
                 class="chip"
                 style="left: 8%; top: 12%"
@@ -75,7 +79,9 @@
               >
                 <span class="ico" style="margin: 0">🧪</span
                 ><span
-                  >Textile Chemicals<small>PVA, sizing, dyeing</small></span
+                  >Sizing Chemicals<small
+                    >PVA, binders, polyester resin etc...</small
+                  ></span
                 >
               </button>
               <button
@@ -84,87 +90,105 @@
                 data-go="#products"
                 data-cat="mach"
               >
-                <span class="ico" style="margin: 0">⚙️</span
-                ><span>Machinery Parts<small>Gears, rollers</small></span>
-              </button>
-              <button
+                <span class="ico" style="margin: 0">🏭</span
+                ><span
+                  >Sizing & weaving machinery
+                  <small>Water Jet looms, air jet looms etc...</small></span
+                ></button
+              ><button
                 class="chip"
                 style="left: 14%; bottom: 10%"
                 data-go="#products"
-                data-cat="raw"
               >
-                <span class="ico" style="margin: 0">📦</span
-                ><span>Raw Materials<small>Yarn and fibre</small></span>
+                <span class="ico" style="margin: 0">⚙️</span
+                ><span
+                  >Sizing &amp; weaving machinery parts<small
+                    >Gears, bearings, rollers and more</small
+                  ></span
+                >
               </button>
             </div>
           </div>
         </section>
-        <section class="sec">
+        <section class="section">
           <div class="wrap">
-            <div class="g4">
-              <button class="tile" data-go="#products" data-cat="chem">
+            <div class="grid-4">
+              <button class="tile reveal" data-go="#products">
                 <div class="ico">🧪</div>
-                <b>Industrial Materials & Chemicals</b></button
-              ><button class="tile" data-go="#products" data-cat="mach">
-                <div class="ico">⚙️</div>
-                <b>Machinery Parts & Components</b></button
-              ><button class="tile" data-go="#products" data-cat="tm">
+                <b>Sizing Chemicals</b>
+                <p class="grey-text">
+                  PVA, binders and polyester resin for a strong, smooth warp.
+                </p></button
+              ><button class="tile reveal" data-go="#products">
+                <div class="ico">🛢️</div>
+                <b>Sizing Machinery</b>
+                <p class="grey-text">
+                  Machines that give steady tension and even drying.
+                </p></button
+              ><button class="tile reveal" data-go="#products">
                 <div class="ico">🏭</div>
-                <b>Textile Machinery</b></button
-              ><button class="tile" data-go="#sourcing" data-cat="sourcing">
-                <div class="ico">🤝</div>
-                <b>Sourcing & Procurement Support</b>
+                <b>Weaving Machinery</b>
+                <p class="grey-text">
+                  Air jet, rapier and water jet looms with Jacquard and Dobby.
+                </p></button
+              ><button class="tile reveal" data-go="#products">
+                <div class="ico">⚙️</div>
+                <b>Sizing & Weaving Machinery Parts</b>
+                <p class="grey-text">
+                  Gears, bearings and rollers to keep machines running.
+                </p>
               </button>
             </div>
           </div>
         </section>
-        <section class="sec t0">
+        <section class="section no-top">
           <div class="wrap">
-            <h2>Featured product categories</h2>
-            <p class="mut">
-              We supply a wide range of products for the textile industry.
+            <h2>What we deal in</h2>
+            <p class="grey-text">
+              Chemicals, machines and parts for sizing and weaving.
             </p>
-            <div class="g4">
-              <button class="tile" data-go="#products" data-cat="chem">
+            <div class="grid-4">
+              <button class="tile" data-go="#products">
                 <img
                   class="pic"
                   src="Assests/cat-chem.jpg"
                   alt=""
                   loading="lazy"
-                /><b class="tname">Textile Chemicals</b
-                ><span class="mut">Browse textile chemicals</span></button
-              ><button class="tile" data-go="#products" data-cat="mach">
+                /><b class="tname">Sizing chemicals</b
+                ><span class="grey-text"
+                  >For stronger, smoother warp</span
+                ></button
+              ><button class="tile" data-go="#products">
                 <img
                   class="pic"
-                  src="Assests/cat-mach.jpg"
+                  src="Assests/sizing.jpg"
                   alt=""
                   loading="lazy"
-                /><b class="tname">Machinery Parts</b
-                ><span class="mut">Browse machinery parts</span></button
-              ><button class="tile" data-go="#products" data-cat="tm">
+                /><b class="tname">Sizing machinery</b
+                ><span class="grey-text">For a dependable beam</span></button
+              ><button class="tile" data-go="#products">
                 <img
                   class="pic"
                   src="Assests/cat-textile-machinery.jpg"
                   alt=""
                   loading="lazy"
-                /><b class="tname">Textile Machinery</b
-                ><span class="mut">Browse textile machinery</span></button
-              ><button class="tile" data-go="#products" data-cat="raw">
+                /><b class="tname">Weaving machinery</b
+                ><span class="grey-text"
+                  >Air jet, rapier and water jet</span
+                ></button
+              ><button class="tile" data-go="#products">
                 <img
                   class="pic"
-                  src="Assests/cat-raw.jpg"
+                  src="Assests/cat-mach.jpg"
                   alt=""
                   loading="lazy"
-                /><b class="tname">Raw Materials</b
-                ><span class="mut">Browse raw materials</span>
+                /><b class="tname">Machinery parts</b
+                ><span class="grey-text">For sizing and weaving machines</span>
               </button>
-            </div>
-            <div class="row">
-              <a class="btn out sm" href="#products">View all products</a>
             </div>
           </div>
         </section>
-        <section class="sec t0">
+        <section class="section no-top">
           <div class="wrap">
             <div class="band">
               <img
@@ -192,36 +216,36 @@
             </div>
           </div>
         </section>
-        <section class="sec t0">
+        <section class="section no-top">
           <div class="wrap">
             <h2>Why choose PrimeTex?</h2>
-            <div class="g4">
-              <div class="card">
-                <div class="ico">🎓</div>
-                <h3>Industry knowledge</h3>
-                <p class="mut" style="margin: 0; font-size: 0.92rem">
-                  Understanding of textile production requirements.
+            <div class="grid-4">
+              <div class="card reveal">
+                <h2 class="count" id="years" style="color: var(--or)">0+</h2>
+                <h3>Years of experience</h3>
+                <p class="grey-text" style="margin: 0; font-size: 0.92rem">
+                  PrimeTex founder’s time in the textile industry.
                 </p>
               </div>
               <div class="card">
                 <div class="ico">🤝</div>
                 <h3>Reliable sourcing</h3>
-                <p class="mut" style="margin: 0; font-size: 0.92rem">
+                <p class="grey-text" style="margin: 0; font-size: 0.92rem">
                   Access to trusted suppliers and quality products.
                 </p>
               </div>
               <div class="card">
                 <div class="ico">💬</div>
                 <h3>Clear communication</h3>
-                <p class="mut" style="margin: 0; font-size: 0.92rem">
+                <p class="grey-text" style="margin: 0; font-size: 0.92rem">
                   Honest, timely and transparent updates.
                 </p>
               </div>
               <div class="card">
-                <div class="ico">⭐</div>
-                <h3>Customer focus</h3>
-                <p class="mut" style="margin: 0; font-size: 0.92rem">
-                  Your requirements are our priority.
+                <div class="ico">🎓</div>
+                <h3>Industry knowledge</h3>
+                <p class="grey-text" style="margin: 0; font-size: 0.92rem">
+                  Understanding of textile production requirements.
                 </p>
               </div>
             </div>
@@ -231,7 +255,7 @@
 
       <!-- ========== ABOUT PAGE ========== -->
       <div class="page" id="page-about">
-        <section class="pg">
+        <section class="banner">
           <img class="bandpic" src="Assests/banner-about.jpg" alt="" />
           <div class="wrap">
             <div class="crumb"><a href="#home">Home</a> › About Us</div>
@@ -239,114 +263,86 @@
             <p>Your trusted partner for textile industry sourcing</p>
           </div>
         </section>
-        <section class="sec">
-          <div class="wrap g2">
+        <section class="section">
+          <div class="wrap grid-2">
             <div>
               <h2>Who we are</h2>
-              <p class="mut">
-                PrimeTex is a trusted trading and sourcing company serving the
-                textile industry. We help manufacturers, mills, processors and
-                industrial buyers source the right products with confidence and
-                ease.
+              <p class="grey-text">
+                Every great fabric begins with the right source. PrimeTex was
+                founded by Munshad Ahmed Ansari, who brings with him more than
+                35+ years of experience gained in the textile industry.
               </p>
-              <p class="mut">
-                Our focus is on understanding your requirements, connecting you
-                with reliable suppliers and ensuring smooth communication
-                throughout the process.
+              <p class="grey-text">
+                Those years taught him that lasting business is built on trust.
+                Our focus is not simply on selling products, but on
+                understanding your problem and offering the best solution for
+                it.
+              </p>
+
+              <p class="grey-text">
+                Once we know what you need, we purchase the right products from
+                reliable suppliers and supply them to you ourselves. You deal
+                with one team, from the first enquiry to the final delivery, and
+                gain a partner for the journey ahead.
               </p>
               <button class="btn" data-quote>Request a Quotation</button>
             </div>
             <img class="main" src="Assests/about.jpg" alt="Textile industry" />
           </div>
         </section>
-        <section class="sec t0">
-          <div class="wrap">
-            <h2>Our values</h2>
-            <div class="g4">
-              <div class="card">
-                <div class="ico">🛡️</div>
-                <h3>Integrity</h3>
-                <p class="mut" style="margin: 0; font-size: 0.92rem">
-                  We believe in honest and transparent business.
+        <section class="section no-top">
+          <div class="wrap promise">
+            <div>
+              <h2>How we do business</h2>
+              <p class="grey-text">
+                Habits learned over many years around sizing and weaving.
+              </p>
+              <img
+                class="promise-pic"
+                src="Assests/sourcing.jpg"
+                alt="Textile work"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <div class="promise-row reveal">
+                <h3>We listen first</h3>
+                <p>Your yarn, fabric and machines decide what we suggest.</p>
+              </div>
+              <div class="promise-row reveal">
+                <h3>We give straight answers</h3>
+                <p>
+                  If something will not suit the job, we say so before you spend
+                  money.
                 </p>
               </div>
-              <div class="card">
-                <div class="ico">✅</div>
-                <h3>Quality</h3>
-                <p class="mut" style="margin: 0; font-size: 0.92rem">
-                  We source products that meet industry standards.
+              <div class="promise-row reveal">
+                <h3>We check before we offer</h3>
+                <p>
+                  Supplier, grade, price and lead time are compared, then you
+                  get a clear quotation.
                 </p>
               </div>
-              <div class="card">
-                <div class="ico">🎯</div>
-                <h3>Commitment</h3>
-                <p class="mut" style="margin: 0; font-size: 0.92rem">
-                  We are dedicated to your success.
-                </p>
-              </div>
-              <div class="card">
-                <div class="ico">🤲</div>
-                <h3>Long-term relationships</h3>
-                <p class="mut" style="margin: 0; font-size: 0.92rem">
-                  We value trust and repeat business.
+              <div class="promise-row reveal">
+                <h3>We stay after delivery</h3>
+                <p>
+                  Call us when you have a question. We would like to be your
+                  supplier next year too.
                 </p>
               </div>
             </div>
           </div>
         </section>
-        <section class="sec t0">
-          <div class="wrap">
-            <h2>Our sourcing approach</h2>
-            <div class="g4">
-              <div class="step card">
-                <b>1</b>
-                <div>
-                  <h3>Understand your requirements</h3>
-                  <p class="mut" style="margin: 0; font-size: 0.9rem">
-                    Product details, specifications, quantity and delivery
-                    needs.
-                  </p>
-                </div>
-              </div>
-              <div class="step card">
-                <b>2</b>
-                <div>
-                  <h3>Find the right suppliers</h3>
-                  <p class="mut" style="margin: 0; font-size: 0.9rem">
-                    We coordinate with trusted suppliers and manufacturers.
-                  </p>
-                </div>
-              </div>
-              <div class="step card">
-                <b>3</b>
-                <div>
-                  <h3>Verify and compare</h3>
-                  <p class="mut" style="margin: 0; font-size: 0.9rem">
-                    We check quality, price, lead time and suitability.
-                  </p>
-                </div>
-              </div>
-              <div class="step card">
-                <b>4</b>
-                <div>
-                  <h3>Share quotation</h3>
-                  <p class="mut" style="margin: 0; font-size: 0.9rem">
-                    You get clear and competitive options.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="sec t0">
+        <section class="section no-top">
           <div class="wrap">
             <div class="band">
               <div>
                 <h2>Why work with PrimeTex?</h2>
                 <p>
-                  We combine industry knowledge, strong supplier networks and
-                  responsive communication to give you practical sourcing
-                  solutions.
+                  Primetex is your experienced sourcing partner. We understand
+                  the textile industry, work with reliable suppliers and stay in
+                  touch with you at every step, so you get the right solution
+                  for your business.
                 </p>
               </div>
               <div class="row" style="margin: 0">
@@ -366,203 +362,127 @@
 
       <!-- ========== PRODUCTS PAGE ========== -->
       <div class="page" id="page-products">
-        <section class="pg">
+        <section class="banner">
           <img class="bandpic" src="Assests/banner-products.jpg" alt="" />
           <div class="wrap">
             <div class="crumb">
               <a href="#home">Home</a> › Products &amp; Solutions
             </div>
-            <h1>Products & Solutions</h1>
-            <p>Quality products for a growing textile industry</p>
+            <h1>Products &amp; Solutions</h1>
+            <p>From yarn to fabric</p>
           </div>
         </section>
-        <section class="sec">
-          <div class="wrap shop">
-            <aside>
-              <h3>Product categories</h3>
-              <div class="cats" role="group" aria-label="Categories">
-                <button data-cat="all" class="on">All products</button>
-                <button data-cat="chem" class="">🧪 Textile Chemicals</button
-                ><button data-cat="mach" class="">⚙️ Machinery Parts</button
-                ><button data-cat="tm" class="">🏭 Textile Machinery</button
-                ><button data-cat="raw" class="">📦 Raw Materials</button
-                ><button data-cat="oth" class="">🔹 Others</button>
-              </div>
-            </aside>
-            <div>
-              <h2 id="cattitle">All products</h2>
-              <input
-                class="srch"
-                id="srch"
-                type="search"
-                placeholder="Search products"
-                value=""
-                aria-label="Search products"
+        <section class="section">
+          <div class="wrap">
+            <h2>Everything for sizing and weaving, in one place</h2>
+            <p class="grey-text">
+              Your chemicals, machines and parts all work together. Get them
+              from one team to save time and avoid confusion.
+            </p>
+            <div class="prod reveal">
+              <img
+                src="Assests/cat-chem.jpg"
+                alt="Sizing chemicals"
+                loading="lazy"
               />
-              <div class="g3" id="plist">
-                <button class="tile" data-go="#product-pva" data-type="chem">
-                  <img
-                    class="pic"
-                    src="Assests/pva.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">PVA (Polyvinyl Alcohol)</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >High quality PVA for textile and industrial
-                    applications.</span
-                  ></button
-                ><button
-                  class="tile"
-                  data-go="#product-sizing"
-                  data-type="chem"
-                >
-                  <img
-                    class="pic"
-                    src="Assests/sizing.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">Sizing Chemicals</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >Sizing chemicals that support consistent warp
-                    preparation.</span
-                  ></button
-                ><button
-                  class="tile"
-                  data-go="#product-dyeing"
-                  data-type="chem"
-                >
-                  <img
-                    class="pic"
-                    src="Assests/dyeing.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">Dyeing Auxiliaries</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >Auxiliaries to support even, reliable dyeing results.</span
-                  ></button
-                ><button
-                  class="tile"
-                  data-go="#product-finishing"
-                  data-type="chem"
-                >
-                  <img
-                    class="pic"
-                    src="Assests/finishing.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">Finishing Chemicals</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >Finishing chemicals for fabric handle and
-                    performance.</span
-                  ></button
-                ><button
-                  class="tile"
-                  data-go="#product-softening"
-                  data-type="chem"
-                >
-                  <img
-                    class="pic"
-                    src="Assests/softening.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">Softening Agents</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >Softening agents for a better fabric feel.</span
-                  ></button
-                ><button
-                  class="tile"
-                  data-go="#product-otherchem"
-                  data-type="chem"
-                >
-                  <img
-                    class="pic"
-                    src="Assests/otherchem.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">Other Chemicals</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >Other process chemicals sourced to your
-                    specification.</span
-                  ></button
-                ><button class="tile" data-go="#product-gears" data-type="mach">
-                  <img
-                    class="pic"
-                    src="Assests/gears.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">Gears &amp; Bearings</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >Machinery components matched to your machine model.</span
-                  ></button
-                ><button
-                  class="tile"
-                  data-go="#product-rollers"
-                  data-type="mach"
-                >
-                  <img
-                    class="pic"
-                    src="Assests/rollers.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">Rollers &amp; Spindles</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >Replacement rollers and spindles for spinning and weaving
-                    lines.</span
-                  ></button
-                ><button class="tile" data-go="#product-yarn" data-type="raw">
-                  <img
-                    class="pic"
-                    src="Assests/yarn.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">Yarn &amp; Fibre</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >Raw yarn and fibre sourced from vetted suppliers.</span
-                  ></button
-                ><button
-                  class="tile"
-                  data-go="#product-packing"
-                  data-type="oth"
-                >
-                  <img
-                    class="pic"
-                    src="Assests/packing.jpg"
-                    alt=""
-                    loading="lazy"
-                  /><b class="tname">Packaging Material</b
-                  ><span class="mut" style="font-size: 0.88rem"
-                    >Packaging supplies for textile shipments.</span
-                  >
+              <div>
+                <h2>Sizing chemicals</h2>
+                <p class="grey-text">
+                  Good weaving starts with a good size. The right recipe coats
+                  and protects each warp yarn so it can take the stress of the
+                  loom. We look at your yarn and fabric before suggesting one.
+                </p>
+                <ul>
+                  <li>PVA, binders and polyester resin</li>
+                  <li>Matched to yarn type and count</li>
+                  <li>Helps reduce warp breaks and shedding</li>
+                </ul>
+                <button class="btn" data-quote="Sizing chemicals">
+                  Request a Quotation
                 </button>
-                <div class="tile looms" data-type="tm">
-                  <p>We deal in new Chinese weaving looms with Jacquard and Dobby, from a reputed top Chinese brand.</p>
-                  <ul>
-                    <li><b>Air Jet Looms</b> for fabric and towel</li>
-                    <li><b>Rapier Looms (Heavy)</b> for fabric and denim</li>
-                    <li><b>Water Jet Looms</b> for polyester fabric and technical textiles</li>
-                  </ul>
-                </div>
               </div>
-              <p class="mut" id="noresult" hidden>
-                No products match your search.
-              </p>
+            </div>
+            <div class="prod reveal">
+              <img
+                src="Assests/sizing.jpg"
+                alt="Sizing machinery"
+                loading="lazy"
+              />
+              <div>
+                <h2>Sizing machinery</h2>
+                <p class="grey-text">
+                  A sizing machine decides how even your beam will be. Tension,
+                  size pick-up and drying all need to stay under control. Tell
+                  us your yarn and daily output, and we will discuss what suits
+                  you.
+                </p>
+                <ul>
+                  <li>Steady tension control</li>
+                  <li>Even size pick-up and drying</li>
+                  <li>Selected to match your production</li>
+                </ul>
+                <button class="btn" data-quote="Sizing machinery">
+                  Request a Quotation
+                </button>
+              </div>
+            </div>
+            <div class="prod reveal">
+              <img
+                src="Assests/cat-textile-machinery.jpg"
+                alt="Weaving machinery"
+                loading="lazy"
+              />
+              <div>
+                <h2>Weaving machinery</h2>
+                <p class="grey-text">
+                  We deal in new Chinese weaving looms with Jacquard and Dobby,
+                  from a reputed top brand. The right choice depends on your
+                  fabric, width and target output.
+                </p>
+                <ul>
+                  <li>Air Jet looms for fabric and towel</li>
+                  <li>Heavy Rapier looms for fabric and denim</li>
+                  <li>Water Jet looms for polyester and technical textiles</li>
+                </ul>
+                <button class="btn" data-quote="Weaving machinery">
+                  Request a Quotation
+                </button>
+              </div>
+            </div>
+            <div class="prod reveal">
+              <img
+                src="Assests/cat-mach.jpg"
+                alt="Machinery parts"
+                loading="lazy"
+              />
+              <div>
+                <h2>Machinery parts</h2>
+                <p class="grey-text">
+                  A small part can stop a whole machine. Share the machine
+                  model, a part number or a photo, and we will help you find the
+                  correct replacement.
+                </p>
+                <ul>
+                  <li>Gears and bearings</li>
+                  <li>Rollers and other machine components</li>
+                  <li>Matched to your machine model</li>
+                </ul>
+                <button class="btn" data-quote="Machinery parts">
+                  Request a Quotation
+                </button>
+              </div>
             </div>
           </div>
           <div class="wrap" style="margin-top: 44px">
             <div class="band">
               <div>
-                <h2>Need a specific product?</h2>
-                <p>Tell us what you need and we will source it for you.</p>
+                <h2>Know someone we could help?</h2>
+                <p>A good word from you means a lot. Pass PrimeTex on.</p>
               </div>
               <div class="row" style="margin: 0">
-                <button class="btn" data-quote>Request a Quotation</button
-                ><a
-                  class="btn wa"
-                  target="_blank"
-                  rel="noopener"
-                  href="https://wa.me/923132373984?text=Hello%20PrimeTex%2C%20I%20need%20a%20specific%20product."
-                  >Chat on WhatsApp</a
-                >
+                <a class="btn" id="shareWa" target="_blank" rel="noopener"
+                  >Share on WhatsApp</a
+                ><button class="btn wa" id="copyLink">Copy website link</button>
               </div>
             </div>
           </div>
@@ -571,95 +491,77 @@
 
       <!-- ========== SOURCING PAGE ========== -->
       <div class="page" id="page-sourcing">
-        <section class="pg">
+        <section class="banner">
           <img class="bandpic" src="Assests/banner-sourcing.jpg" alt="" />
           <div class="wrap">
-            <div class="crumb">
-              <a href="#home">Home</a> › Sourcing Capabilities
-            </div>
-            <h1>Sourcing Capabilities</h1>
-            <p>From inquiry to delivery, we support your needs</p>
+            <div class="crumb"><a href="#home">Home</a> › Our Experience</div>
+            <h1>Our Experience</h1>
+            <p>35+ years around sizing and weaving</p>
           </div>
         </section>
-        <section class="sec">
+        <section class="section">
+          <div class="wrap grid-2">
+            <div class="big35">
+              <strong class="count">0+</strong><span>years in textiles</span>
+            </div>
+            <div>
+              <h2>Experience you can talk to</h2>
+              <p class="grey-text">
+                PrimeTex founder, Munshad Ahmed Ansari, has spent more than 35
+                years in the textile industry. Bring us a problem and we will
+                talk it through before talking about products.
+              </p>
+              <p class="grey-text">
+                Sizing and weaving depend on each other. A weak size shows up on
+                the loom, and a poorly set machine can waste good chemicals.
+                That is why we ask about the whole process, from your yarn to
+                the finished fabric.
+              </p>
+              <p class="grey-text">
+                Whether you need a chemical, a machine or a single part, you get
+                a straight answer about what will suit the job, and someone to
+                call after it is delivered.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="section no-top">
           <div class="wrap">
-            <h2>How we support your sourcing needs</h2>
-            <p class="mut">Select a step to see what happens.</p>
-            <div class="g4" id="steps">
-              <button class="tile" data-step="0">
+            <h2>Sound familiar?</h2>
+            <div class="grid-3">
+              <div class="card problem reveal">
+                <div class="ico">🧵</div>
+                <h3>Warp keeps breaking?</h3>
+                <p class="grey-text">
+                  We check the size recipe, pick-up and yarn together.
+                </p>
+              </div>
+              <div class="card problem reveal">
+                <div class="ico">💧</div>
+                <h3>Size shedding on the loom?</h3>
+                <p class="grey-text">
+                  The size film, moisture or binder may need attention.
+                </p>
+              </div>
+              <div class="card problem reveal">
                 <div class="ico">🏭</div>
-                <b>Supplier network</b>
-                <div class="mut" style="font-size: 0.88rem">
-                  Access to verified suppliers in key regions.
-                </div></button
-              ><button class="tile" data-step="1">
-                <div class="ico">🔬</div>
-                <b>Technical understanding</b>
-                <div class="mut" style="font-size: 0.88rem">
-                  Specifications, grades and compatibility.
-                </div></button
-              ><button class="tile" data-step="2">
-                <div class="ico">📋</div>
-                <b>Procurement coordination</b>
-                <div class="mut" style="font-size: 0.88rem">
-                  Quotation, sample and order coordination.
-                </div></button
-              ><button class="tile" data-step="3">
-                <div class="ico">🚢</div>
-                <b>Packaging and shipping</b>
-                <div class="mut" style="font-size: 0.88rem">
-                  Proper packaging and logistics assistance.
-                </div>
-              </button>
+                <h3>Planning a new loom?</h3>
+                <p class="grey-text">
+                  We begin with your fabric, width and target output.
+                </p>
+              </div>
             </div>
-            <div class="card" id="stepinfo" style="margin-top: 18px"></div>
           </div>
         </section>
-        <section class="sec t0">
-          <div class="wrap">
-            <h2>Common questions</h2>
-            <details>
-              <summary>What information should I send with an inquiry?</summary>
-              <p class="mut" style="margin: 10px 0 0">
-                Product name, specification or grade, quantity, delivery
-                location and any reference photo or document.
-              </p>
-            </details>
-            <details>
-              <summary>Can you source products that are not listed?</summary>
-              <p class="mut" style="margin: 10px 0 0">
-                Yes. Tell us what you need and we will check with our supplier
-                network.
-              </p>
-            </details>
-            <details>
-              <summary>How long does a quotation take?</summary>
-              <p class="mut" style="margin: 10px 0 0">
-                It depends on the product and supplier. We will confirm when we
-                receive your requirement.
-              </p>
-            </details>
-          </div>
-        </section>
-        <section class="sec t0">
+        <section class="section no-top">
           <div class="wrap">
             <div class="band">
               <div>
-                <h2>Tell us your requirement</h2>
-                <p>
-                  Share product details, specifications or a reference image. We
-                  will take care of the rest.
-                </p>
+                <h2>Tell us what is happening on your floor</h2>
+                <p>Share the details or a photo.</p>
               </div>
               <div class="row" style="margin: 0">
-                <button class="btn" data-quote>Request a Quotation</button
-                ><a
-                  class="btn wa"
-                  target="_blank"
-                  rel="noopener"
-                  href="https://wa.me/923132373984?text=Hello%20PrimeTex%2C%20I%20need%20a%20specific%20product."
-                  >Chat on WhatsApp</a
-                >
+                <button class="btn" data-quote>Request a Quotation</button>
               </div>
             </div>
           </div>
@@ -668,7 +570,7 @@
 
       <!-- ========== CONTACT PAGE ========== -->
       <div class="page" id="page-contact">
-        <section class="pg">
+        <section class="banner">
           <img class="bandpic" src="Assests/banner-contact.jpg" alt="" />
           <div class="wrap">
             <div class="crumb"><a href="#home">Home</a> › Contact Us</div>
@@ -676,12 +578,12 @@
             <p>Let’s discuss your requirements</p>
           </div>
         </section>
-        <section class="sec">
-          <div class="wrap g2" style="align-items: start">
+        <section class="section">
+          <div class="wrap grid-2" style="align-items: start">
             <div>
               <div class="card" style="margin-bottom: 18px">
                 <h3>Chat on WhatsApp</h3>
-                <p class="mut">
+                <p class="grey-text">
                   Get quick responses, share product photos or ask questions
                   directly on WhatsApp.
                 </p>
@@ -701,37 +603,38 @@
                 </div>
                 <div class="spec">
                   <span>Email</span
-                  ><a
-                    href="mailto:rizwanahmedansari889@gmail.com"
-                    >rizwanahmedansari889@gmail.com</a
+                  ><a href="mailto:primetextpl@gmail.com"
+                    >primetextpl@gmail.com</a
                   >
                 </div>
                 <div class="spec">
-                  <span>Location</span><span>Office No. 134, 4th Floor, Wazir Mansion, Aiwan-e-Tijarat Road, Karachi, Pakistan</span>
+                  <span>Location</span
+                  ><span
+                    >Office No. 134, 4th Floor, Wazir Mansion, Aiwan-e-Tijarat
+                    Road, Karachi, Pakistan</span
+                  >
                 </div>
                 <div class="spec">
                   <span>Business hours</span
                   ><span>Mon–Sat, 9:00 AM – 6:00 PM</span>
                 </div>
-                <a
-                  class="btn out sm"
-                  style="margin-top: 14px"
-                  target="_blank"
-                  rel="noopener"
-                  href="https://www.google.com/maps/search/?api=1&query=Wazir+Mansion%2C+Aiwan-e-Tijarat+Road%2C+Karachi%2C+Pakistan"
-                  >Open in Google Maps</a
-                >
+                <iframe
+                  class="map"
+                  title="Office map"
+                  loading="lazy"
+                  src="https://www.google.com/maps?q=Wazir+Mansion,+Aiwan-e-Tijarat+Road,+Karachi&output=embed"
+                ></iframe>
               </div>
             </div>
             <div class="card">
               <h3>Send us a message</h3>
-              <p class="mut">
+              <p class="grey-text">
                 Fill out the form and we will get back to you as soon as
                 possible.
               </p>
               <div id="cform">
                 <form
-                  action="https://formsubmit.co/rizwanahmedansari889@gmail.com"
+                  action="https://formsubmit.co/primetextpl@gmail.com"
                   method="POST"
                 >
                   <input
@@ -739,7 +642,7 @@
                     name="_subject"
                     value="New quotation request"
                   />
-                  <div class="f2">
+                  <div class="form-2">
                     <label
                       ><span>Your name *</span
                       ><input name="name" required /></label
@@ -758,6 +661,10 @@
                     ><span>Product required *</span
                     ><select name="product" class="prodlist" required>
                       <option value="">Select product</option>
+                      <option>Sizing chemicals</option>
+                      <option>Sizing machinery</option>
+                      <option>Weaving machinery</option>
+                      <option>Machinery parts</option>
                     </select></label
                   >
                   <label
@@ -777,77 +684,6 @@
           </div>
         </section>
       </div>
-
-      <!-- ========== PRODUCT DETAIL PAGE ========== -->
-      <div class="page" id="page-product">
-        <section class="pg">
-          <div class="wrap">
-            <div class="crumb">
-              <a href="#home">Home</a> › <a href="#products">Products</a> ›
-              <span class="pname"></span>
-            </div>
-            <h1><span class="pname"></span></h1>
-            <p>Product detail</p>
-          </div>
-        </section>
-        <section class="sec">
-          <div class="wrap g2" style="align-items: start">
-            <div>
-              <img class="main" id="main" alt="" />
-              <div class="thumbs" id="thumbs"></div>
-            </div>
-            <div>
-              <h2 class="pname"></h2>
-              <p class="mut" id="pdesc"></p>
-              <h3>Key specifications</h3>
-              <div id="specs"></div>
-              <div class="row">
-                <button class="btn" data-quote id="pquote">
-                  Request a Quotation</button
-                ><a class="btn wa" id="pwa" target="_blank">Chat on WhatsApp</a>
-              </div>
-            </div>
-          </div>
-          <div class="wrap" style="margin-top: 40px">
-            <div class="tabs">
-              <button class="on" data-tab="tab1">Applications</button
-              ><button data-tab="tab2">Documents</button
-              ><button data-tab="tab3">Additional information</button>
-            </div>
-            <ul class="tabtext" id="tab1">
-              <li>Textile and industrial use</li>
-              <li>Ask us about your application</li>
-            </ul>
-            <ul class="tabtext" id="tab2" hidden>
-              <li>Technical data sheet (TDS): available on request</li>
-              <li>Material safety data sheet (MSDS): available on request</li>
-            </ul>
-            <ul class="tabtext" id="tab3" hidden>
-              <li>Minimum order quantity (MOQ) may apply</li>
-              <li>Lead time depends on availability</li>
-              <li>Custom packaging available on request</li>
-            </ul>
-          </div>
-          <div class="wrap" style="margin-top: 40px">
-            <div class="band">
-              <div>
-                <h2>Questions or a different quantity?</h2>
-                <p>Our team is ready to help you find the right solution.</p>
-              </div>
-              <div class="row" style="margin: 0">
-                <button class="btn" data-quote>Request a Quotation</button
-                ><a
-                  class="btn wa"
-                  target="_blank"
-                  rel="noopener"
-                  href="https://wa.me/923132373984?text=Hello%20PrimeTex%2C%20I%20need%20a%20specific%20product."
-                  >Chat on WhatsApp</a
-                >
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
     </main>
     <footer>
       <div class="wrap">
@@ -856,7 +692,7 @@
             <a class="logo" href="#home"
               ><img src="./Assests/Logo.png" alt=""
             /></a>
-            <p class="mut" style="margin-top: 12px; font-size: 0.92rem">
+            <p class="grey-text" style="margin-top: 12px; font-size: 0.92rem">
               Connecting textile businesses with the right sourcing solutions.
             </p>
           </div>
@@ -864,14 +700,18 @@
             <h3>Quick Links</h3>
             <a href="#home">Home</a><a href="#about">About Us</a
             ><a href="#products">Products &amp; Solutions</a
-            ><a href="#sourcing">Sourcing Capabilities</a
+            ><a href="#sourcing">Our Experience</a
             ><a href="#contact">Contact Us</a>
           </div>
           <div>
             <h3>Get in Touch</h3>
-            <p class="mut ftext">+92 313 2373984<br />+92 313 1288696</p><a href="mailto:rizwanahmedansari889@gmail.com"
-              >rizwanahmedansari889@gmail.com</a
-            ><p class="mut ftext">Office No. 134, 4th Floor, Wazir Mansion,<br />Aiwan-e-Tijarat Road, Karachi, Pakistan</p><a
+            <p class="grey-text ftext">+92 313 2373984<br />+92 313 1288696</p>
+            <a href="mailto:primetextpl@gmail.com">primetextpl@gmail.com</a>
+            <p class="grey-text ftext">
+              Office No. 134, 4th Floor, Wazir Mansion,<br />Aiwan-e-Tijarat
+              Road, Karachi, Pakistan
+            </p>
+            <a
               class="btn wa sm"
               id="ftwa"
               href="https://wa.me/923132373984?text=Hello%20PrimeTex"
@@ -881,7 +721,7 @@
             >
           </div>
         </div>
-        <div class="copy">© 2026 PrimeTex. All rights reserved.</div>
+        <div class="copy">© 2027 PrimeTex. All rights reserved.</div>
       </div>
     </footer>
     <div
@@ -895,11 +735,11 @@
         <button class="x" data-close aria-label="Close">×</button>
         <h2 id="mt">Request a Quotation</h2>
         <form
-          action="https://formsubmit.co/rizwanahmedansari889@gmail.com"
+          action="https://formsubmit.co/primetextpl@gmail.com"
           method="POST"
         >
           <input type="hidden" name="_subject" value="New quotation request" />
-          <div class="f2">
+          <div class="form-2">
             <label><span>Your name *</span><input name="name" required /></label
             ><label><span>Company name</span><input name="company" /></label>
             <label
@@ -914,6 +754,10 @@
             ><span>Product required *</span
             ><select name="product" class="prodlist" required>
               <option value="">Select product</option>
+              <option>Sizing chemicals</option>
+              <option>Sizing machinery</option>
+              <option>Weaving machinery</option>
+              <option>Machinery parts</option>
             </select></label
           >
           <label
